@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Worst Months of My Life · Aura Baroli</title>
+  <meta name="description" content="The Four Worst Months of My Life, a personal piece by Aura Baroli.">
+  <meta name="author" content="Aura Baroli">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+@layer writings-defaults {
+  body.writings-page {
+    margin: 0;
+    background: #f6f7f9;
+    color: #252a34;
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .writings-page .container {
+    width: min(880px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 36px 0;
+  }
+
+  .writings-page .card {
+    margin-bottom: 24px;
+    padding: 36px;
+    background: #fff;
+    border: 1px solid #e3e6eb;
+    border-radius: 16px;
+  }
+
+  .writings-page h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+  }
+
+  .writings-page h2 { font-size: 1.25rem; }
+  .writings-page .tagline { margin: 0; }
+  .writings-page a { color: inherit; }
+}
+
+.writings-page *, .writings-page *::before, .writings-page *::after {
+  box-sizing: border-box;
+}
+
+.writing-site-header, .writing-site-header nav, .writing-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.writing-site-header { margin-bottom: 32px; }
+.writing-site-name { font-weight: 700; letter-spacing: -0.025em; }
+.writing-site-header a, .writing-footer a { text-decoration: none; }
+.writing-site-header nav { gap: 20px; font-size: 0.875rem; }
+.writing-site-header a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.writing-site-header a:hover, .writing-footer a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.writing-intro { padding-block: 44px; }
+.writing-directory > h2 { margin: 0 0 16px; }
+.writing-list { list-style: none; padding: 0; margin: 0; }
+.writing-list > li + li { border-top: 1px solid #dce0e6; }
+.writing-link { display: block; padding: 24px 0; color: inherit; text-decoration: none; }
+.writing-link h3 { margin: 8px 0; font-size: 1.2rem; line-height: 1.4; letter-spacing: -0.02em; }
+.writing-link p { margin: 0; line-height: 1.65; }
+.writing-link:hover h3 { text-decoration: underline; text-underline-offset: 5px; }
+.writing-arrow { display: inline-block; margin-left: 6px; font-size: 1rem; }
+.writing-meta { margin: 0; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.025em; }
+.writing-back { display: inline-block; margin-bottom: 24px; font-size: 0.875rem; text-underline-offset: 4px; }
+.writing-article-header { padding-bottom: 28px; border-bottom: 1px solid #dce0e6; }
+.writing-article-header h1 { margin-top: 16px; overflow-wrap: anywhere; }
+.writing-deck { margin: 16px 0; font-size: 1.125rem; line-height: 1.6; }
+.writing-byline { margin: 16px 0 8px; font-size: 0.875rem; }
+.writing-prose { max-width: 66ch; margin-inline: auto; padding-top: 12px; font-size: 1.0625rem; line-height: 1.85; overflow-wrap: anywhere; }
+.writing-prose p { margin: 1.25em 0; }
+.writing-prose h2, .writing-prose h3 { margin-top: 1.8em; line-height: 1.4; }
+.writing-prose blockquote { margin: 28px 0; padding: 0 0 0 24px; border-left: 3px solid #aab2bf; font-style: italic; }
+.writing-prose a { text-decoration: underline; text-underline-offset: 3px; }
+.writing-prose img { display: block; max-width: 100%; height: auto; }
+.writing-prose pre { max-width: 100%; overflow-x: auto; }
+.writing-footer { margin-top: 32px; padding: 0 4px 12px; font-size: 0.8rem; }
+.writings-page a:focus-visible { outline: 3px solid #526589; outline-offset: 5px; border-radius: 2px; }
+.skip-link { position: absolute; top: 8px; left: 8px; padding: 12px 16px; background: #fff; color: #252a34 !important; border: 1px solid #252a34; z-index: 10; transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }
+
+@media (max-width: 560px) {
+  .writings-page .container { width: calc(100% - 32px); padding-block: 24px; }
+  .writings-page .card { padding: 24px; }
+  .writing-site-header { gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+  .writing-site-header nav { gap: 16px; }
+  .writing-footer { flex-wrap: wrap; gap: 16px; }
+  .writing-prose { font-size: 1rem; }
+}
+
+@media print {
+  .writing-site-header, .writing-back, .writing-footer, .skip-link { display: none; }
+  body.writings-page { background: #fff; color: #000; }
+  .writings-page .container { width: 100%; padding: 0; }
+  .writings-page .card { border: 0; border-radius: 0; padding: 0; box-shadow: none; }
+  .writing-prose { max-width: none; }
+}
+
+.writing-cover { margin: 32px auto; max-width: 360px; }
+.writing-cover img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.writing-epigraph { margin: 2em 0; }
+.writing-epigraph figcaption { margin-top: 16px; font-size: .875rem; line-height: 1.65; }
+.writing-article-header h1 em { font-style: italic; }
+.writing-notes { margin-top: 3em; padding-top: 12px; border-top: 1px solid #dce0e6; font-size: .875rem; }
+.writing-notes .reference-back { display: inline-block; margin-bottom: 12px; font-size: .8rem; }
+.writing-prose sup { font-size: .75em; line-height: 0; }
+.writing-prose :target { scroll-margin-top: 24px; }
+@media print { .reference-back { display: none !important; } .writing-cover { max-width: 200px; } }
+.writing-prose .writing-poem { margin: 2em 0; }
+.writing-prose .writing-poem blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-style: normal;
+}
+.writing-prose .writing-poem .poem-lines {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: clamp(.875rem, 2.8vw, 1.0625rem);
+  line-height: 1.8;
+}
+.writing-prose .writing-poem figcaption {
+  margin-top: 1em;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+.writing-prose .text-underline { text-decoration: underline; }
+
+  </style>
+</head>
+<body class="writings-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="container">
+    <header class="writing-site-header">
+      <a class="writing-site-name" href="../index.html">Aura Baroli</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../writings.html">Writings</a>
+      </nav>
+    </header>
+    <main id="main">
+      <a class="writing-back" href="../writings.html">← All writings</a>
+      <article class="card writing-article" aria-labelledby="writing-title">
+        <header class="writing-article-header">
+          <h1 data-source-paragraph="0" id="writing-title"><em>The Four Worst Months of My Life</em></h1>
+          <p data-source-paragraph="1" class="writing-byline">By Aura Baroli</p>
+        </header>
+        <div class="writing-prose">
+          <figure class="writing-epigraph">
+            <blockquote data-source-paragraph="4" lang="de">“Wir haben so viel zu sagen, und wir werden es niemals sagen.”</blockquote>
+            <figcaption data-source-paragraph="5">–– Paul to his mother, Erich Maria Remarque’s <em>All Quiet on the Western Front, </em>Chapter 7</figcaption>
+          </figure>
+          <p data-source-paragraph="6">My days usually begin at four in the morning, though it is hardly by choice. More often than not, I find my computer in bed with me, its screen stuck on whatever series I was watching before I dozed off. The air in my room is stuffy and uncomfortably humid, yet cold and annoyingly perfumed. I normally try to fall back asleep as soon as possible, but some nights are worse than others; every position touches a different nerve, every movement wakes a different memory.</p>
+          <p data-source-paragraph="7">On such occasions, which are a lot more frequent now than in the past, I turn to liquid sleep for some help. Eventually, I will become addicted to it, but for now the dose I take is within the limits. It is more than double what I used to take just six months ago, but it is not a problem for <em>these</em> four months. Five, ten, fifteen, twenty, twenty-five drops. Twenty-six. That is the dose I have settled on for now.</p>
+          <p data-source-paragraph="8">Drinking it is always the worst part: the drops collect themselves in a large bitter pool at the bottom of the glass, where they sit still until I have taken the last gulp of water into my mouth. After this, the countdown begins. Delorazepam takes one hour to reach peak concentration in human plasma, which means that, on bad nights like this one, I am stuck on the curb of a bus stop with the worst company imaginable: my mind.</p>
+          <p data-source-paragraph="9">I will spare you its inner workings; just know that, after some time spent arguing with it, my eyelids become heavier and warmer, until they close completely. After a brief period of darkness comes a shower of light, colours, shapes, bodies, and smells. Dreams have become very frequent since I started hormone replacement therapy, and they are remarkably intense, although cruel is probably a better way to describe them. These dreams usually mock me, hate me and shred me, until I start yelling at them and begin twisting in my bed.</p>
+          <p data-source-paragraph="10">I guess then it becomes easy to understand why I take what I take when I wake up in the morning.</p>
+          <p data-source-paragraph="11">I call it the schizo medicine. The John Nash Juice, if I am in the mood for jokes. The campus psychiatrist prescribed it to me in October, at the end of our first appointment. As an atypical antipsychotic, it is supposed to stabilize and lift at the same time, other than of course prevent you from seeing things that aren’t there. It is mainly used to treat schizophrenia and mania in bipolar disorder, but to be clear, I have, or am, neither of those things. However, the thing that I do have seems to be weakened by it, and since that had never happened with any antidepressant or mood stabiliser, I now take this antipsychotic every morning, religiously, right after waking up. Sometimes, if there is some left in the fridge, I chug the Aripiprazole down with some cold orange juice to mask its bitter taste. It almost never works.</p>
+          <p data-source-paragraph="12">After the juice, I put on the same clothes that I had when I arrived here, and I walk out in the prickly rain. I stride down towards the University together with small streams of clouded water flowing symmetrically at the base of each curb. Occasionally, an obstacle turns the creeks into small rapids; most of the times it is dead leaves, clumping around bags of rotten rubbish. Bins are a somewhat of a mirage here: people can just throw ill-closed sacks of unsorted trash onto the street and leave them there until someone from the city finally picks them up, though by the time that happens the bags have already been torn apart by the weather or cars and the air has drowned in the stench of the narrow alleys.</p>
+          <p data-source-paragraph="13">When the rain falls or the wind blows, which is most days, the smell is not as bad, but my shoes are still a mess. My other enemies, apart from homeowners and their trash, are pet owners and their dogs.  Apparently, cleaning up after your animal is also not contemplated here: owners simply allow their dogs to relieve themselves wherever they want and then walk away, without caring for whoever comes next. Funnily enough, animal excrements are the last thing I see every morning before entering the campus; there is a spot, right below a row of townhouses, that is apparently a fan favourite.</p>
+          <p data-source-paragraph="14">I turn the corner onto Rue Saint Maurice, pass the small mountains of brown matter below the maisonettes, and arrive at the gate where the security checks take place. I open my bag, show my ID card, let the guard take a good look inside, and walk below the 1619 that towers above the entrance. Most of my classes take place in the golden building at the back of the left courtyard, and since I always arrive here early, there is almost no one around. I allow myself to stare at the CHA-RI-TAS engraving on the vault of the main hall for a few seconds and then push the door that opens onto the damp courtyard.</p>
+          <p data-source-paragraph="15">Except for the gold building, everything here is frozen in time. The cobblestones, smooth and slippery after four hundred years of steps, cover the earth like chaotic tectonic plates, bound together by a magma of mushy leaves. Three oaks emerge from the centre of a small patch of grass, soaring towards the sky in search for the smallest ray of tepid light. The campus vineyards, wrinkled like the skin of an old woman, hang above the grey pathways, their leaves leaking icy water onto the ground. I look at all of this from a bench in the corner of the courtyard, as I listen to Fausto Leali’s <em>A Chi</em> through my cheap headphones.</p>
+          <p data-source-paragraph="16">Class starts at ten in the morning, sometimes half past twelve in the afternoon. Still, I wish I could skip them to stay home and sleep, but I cannot do that, as attendance is mandatory. I climb the three flights of stairs that separate me from the classroom and cautiously enter the high school sized room that will hold us for the next two hours. No one is in yet. I choose my seat based on a mental map of where others usually sit, and since the map tells me to pick the leftmost seat in the second row, I walk over and sit there without pondering further.</p>
+          <p data-source-paragraph="17">The psychiatrist I met here says that I should go out more. Visit the museums, the Christmas markets or something like that. My counsellor instead thinks that I should catch whatever opportunity to interact comes my way. According to both, I should contact my psychotherapist and schedule a session as soon as possible. It is important that I talk to someone regularly, they argue. I haven’t spoken to my psychotherapist since I came here. I don’t plan to do it in the future.</p>
+          <p data-source-paragraph="18">Like the map predicted, no one chooses to sit next to me, even though the classroom is small. At twelve minutes past ten, the lesson begins. Here’s a fun thing. The antipsychotic I take has two main side effects: insomnia (coupled with poor sleep quality) and restlessness, which means I often struggle to control my body and concentrate my mind. The benzodiazepine I use to fall back asleep, on the other hand, has the opposite side effect, drowsiness, which unfortunately does not cancel out the first two. What this means, in practice, is that I spend most of my time trapped between an all-encompassing desire to fall asleep and an equally annoying impulse to throw chairs across the room. Lectures then become hours long torture sessions from which escape is not only impossible, but also useless, since there is no place on Earth where I would not feel this way. Still, I would give anything to get up and walk away.</p>
+          <p data-source-paragraph="19">I look at the digital clock next to the door with the eyes of someone who is about to be executed and is waiting for the call from the Supreme Court that will give them a second chance. Slides morph into one another at an offensively slow pace. I hear someone in the back yawning louder than they should have. The image of their mouth open gives me the ick. I see a pen doodling meaningless shapes in the corner of my eye. The sound of it scratches my brain the wrong way. My foot furiously taps on the floor next to my backpack. I’m about to stand up, I can’t take it anymore. Thankfully, the professor is as disinterested as us, and he lets the class go early. I gather my things quickly and run down the stairs without waiting for any of my classmates.</p>
+          <p data-source-paragraph="20">Despite my quick start, when I arrive at the cafeteria the line for the self-service extends out of the building. Whenever the queue is this long, I usually have to wait for at least half an hour before I can get some food in my mouth. Several people push me to the side with their jackets to cut the line and reach their friends. Minutes pass and the line gets longer. This is what I get for never coming down from class with someone.</p>
+          <p data-source-paragraph="21">I place the tray in front of me and sit down at a table facing the entrance. As I eat, I turn my eyes towards the different groups of exchange students situated in my field of view. Most comprise different nationalities, but some have just one, like the Italian crew.  I don’t have much to say about that lot, as I didn’t get involved with any of them since coming here. One of the guys in the group reminded me too much of someone else.</p>
+          <p data-source-paragraph="22">The truth is I haven’t made any new friends in these four months, of any nationality. I just couldn’t. After your body gets injured in a fire, a particular kind of scar tends to form. They’re called contractures. A contracture occurs when the body overreacts during the healing of a burn. Very slowly, the damaged tissue begins pulling on the surrounding skin, turning it inwards, until it permanently changes shape and movement becomes impossible. I got one of these not too long ago. And now I can’t move.</p>
+          <p data-source-paragraph="23">One good thing about not talking to anyone is that time accelerates. Entire hours begin falling out of memory enthralled by bitter tears of defeat, each one growing the river of things I cannot even think about feeling. I used to hate feeling life bead off my skin, as water does onto concrete, but I’ve changed my view on it. Concerning as it may sound, not feeling anything has its benefits. Pain disappears in the whirls of the whirlpools before I can even touch it, leaving me with a buzzing emptiness that at least does not butchers its way into the back of my head.</p>
+          <p data-source-paragraph="24">I toss the food that’s left in my plate into the trashcan, exit the cafeteria and walk towards the old building under the anointed clouds. I don’t know why I bother going to the library. It’s not like I have a neat schedule of what I need to study every day in order to keep up with my classes. Lately, I’ve just been drifting from place to place, barely hanging on to the piece of junk I call my body. Organisation is certainly not one of my top priorities.</p>
+          <p data-source-paragraph="25">Still, it’s a ritual all students must take part in. I let my backpack fall to the floor and slide out the chair of a table next to the windows. Outside, nude branches move alongside the salty wind. I take out my laptop, place it in front of me and turn it on.</p>
+          <p data-source-paragraph="26">I stare at it.</p>
+          <p data-source-paragraph="27">Four hours later, the black screen stares back at me. In the meantime, one guy and two other girls have found their way to my table and have occupied its three remaining corners. The tip of his laptop scrapes the back of my screen with a scratching sound that makes my skin crawl. I can smell his breath on my face. That’s enough. I raise from my seat with the hurry of someone who’s got somewhere to be and fill my backpack as fast as I possibly can while blood begins pulsating violently in my ears.</p>
+          <p data-source-paragraph="28">I rush out the red gates and slow down only as I reach the southern end of the plaza and turn onto Rue Gambetta. Along the street is a collection of two to three story buildings with small shops that do well at masking the true size of this city. Between the street and the sidewalk, brown leaves and dirty cigarettes choke a series of rain gardens, while plastic bags float in the puddles left over by the morning rains.</p>
+          <p data-source-paragraph="29">The Carrefour dominates one of the craters that surround the campus. They are spots devoid of any buildings, home to either overgrown vegetation and old encampments, or cracked asphalt and abandoned shopping carts. The edges of these craters are populated by families of truncated buildings, their cuts and creases unmercifully exposed to the elements. I cross the parking lot, stroll pass the security guard stationed at the entrance and grab hold of a red container filled with old receipts.</p>
+          <p data-source-paragraph="30">This store has been under renovation since the day I arrived here, which makes the shopping experience almost absurdly chaotic. Nothing is where it is supposed to be, old products sit forgotten on the shelves and entire bags of pasta and chips rest splattered on the floor, crushed to dust by the feet of customers and worker alike. As usual, I can’t find what I am looking for, so I take a pre-made meal out of the fridge and use the automated checkout to get out as quickly as possible.</p>
+          <p data-source-paragraph="31">I pass beside the perpetually closed church in Place Museux where campus is and head towards my apartment in the dimply lit darkness. Shaved homes sit with their shutters closed all along the small streets. Most are empty: the children of those who lived there are turning them into students’ apartments. As I climb up the hill, a torn up Á VENDRE sign hovers above my head. The face of the real estate agent is split in two.</p>
+          <p data-source-paragraph="32">The building I spend my nights in sits across a large boulevard where cars rarely slow down, so it is common for me to wait several minutes before trying to cross. On the other side of the road, the swings in the park shiver over a patch of cardboard grass, as if reminiscing a shameful memory in a distant past. Yellow leaves orbit around the light of a lamppost, like clueless planets who haven’t realized their beloved sun is no longer there. In the parking lot, a tree trunk bleeds translucent resin where a car hit it on a turbulent day of August. No one’s around.</p>
+          <p data-source-paragraph="33">I arrive home at around six in the evening. My flatmates are already here, spread between the kitchen and the living room. I don’t talk to them either. History shows that any prologued interaction between me and any other human beings has the potential to turn catastrophic, so avoidance is the only strategy I can think of. I turn the key to access my room and land on the bed with an audible sigh. There are simply too many hours in a day and not enough things to keep my mind occupied. I wake my phone and begin scrolling away at the sight of other people’s perfect bodies.</p>
+          <p data-source-paragraph="34">When it’s time to eat, I usually do one of three things: either I heat up the pre-made meal that I bought at Carrefour, I prepare myself a boring plate of pasta that tastes like shoe soles, or I skip the meal entirely. If you were to ask me the reason for the last item on the list, I’d probably tell you that it’s the hormones, they make me feel nauseous, but the truth is that there are days on which I don’t see the point of eating. I don’t have coursework to complete, I don’t have parties to attend, and I don’t have trips to plan. I don’t have <em>people</em> to go to. So, what is the point of getting calories into this body?</p>
+          <p data-source-paragraph="35">Some days I want to order take-out, but then I remind myself of the mac and cheese or the salad that I bought earlier in the afternoon, and the craving dies out. Besides, it would barely make a difference: since late September, all food tastes the same to me. I take the pasta salad out of the paper bag and begin chewing each bite very slowly. About halfway through, I start to feel nauseous. I stop eating and leave the rest untouched.</p>
+          <p data-source-paragraph="36">I press my ear against the door to get a grip of the situation on the other side of the wall. Once I am sure the coast is clear, I grab my things and run to the bathroom to get changed. My body has changed shape since starting hormone replacement therapy: my hips have gotten wider, my skin has turned clearer, and my breasts have grown tender. Still, I can’t shake the feeling that my body is not changing fast enough. The possibility that at end of all this I may still be unhappy flashes red in front of my eyes, and I can’t help but stare at it with growing concern. Because if the body was never the problem, then what is?</p>
+          <p data-source-paragraph="37">I cover myself up to the chin with a thick wool blanket my mother gave me for Christmas a few years ago. I close my eyes and let my mind wander. One moment plays on repeat: an old plane is flying low to the ground, low enough to touch the top of the trees with its wings and engines, and is getting lower and lower. It will crash unless it can gain speed and climb again. The engines are losing pieces, and an alarm begins resounding in the cockpit. Trees are piercing the wing just like glass pierces skin. The fuel is burning orange. One wing detaches. The plane banks to the right and crashes into the forest with an agonizing sound. Darkness. I fall asleep.</p>
+        </div>
+      </article>
+    </main>
+    <footer class="writing-footer">
+      <a href="../writings.html">← All writings</a>
+      <a href="mailto:aura@aurabaroli.com">Get in touch</a>
+    </footer>
+  </div>
+</body>
+</html>
